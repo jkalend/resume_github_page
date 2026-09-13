@@ -24,6 +24,14 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    name: "Latchkey",
+    description:
+      "A local-first password manager for Windows and Linux/WSL built from scratch in Rust: Argon2id key derivation wrapping a random DEK, AES-256-GCM/ChaCha20-Poly1305 per-item AEAD records, and a byte-level documented vault format with an independent Python cross-implementation proving the spec. CLI and TUI share one operations layer; clipboard auto-clear uses Win32 delayed rendering. Zero network capability — CI-enforced via dependency-tree bans, not promises. Fuzzed parsers (8 targets, ~10⁸ execs), ADR-driven security decisions, threat model and crypto spec written before the code.",
+    link: "https://github.com/jkalend/latchkey",
+    tags: ["Rust", "Cryptography", "CLI", "TUI", "Security"],
+    featured: true,
+  },
+  {
     name: "Storehouse",
     description:
       "A proof-of-concept storage and inventory management system built with Go microservices communicating via gRPC, orchestrated on Kubernetes. Includes an Inventory Service (product stock levels), Order Service (customer orders), with Docker containerization and automatic database schema initialization with sample data. Designed as an educational exercise in distributed systems, gRPC inter-service communication, and resilient architecture. Includes a testing client and PowerShell scripts for proto generation, image build, and K8s deployment.",
