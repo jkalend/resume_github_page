@@ -10,9 +10,9 @@ export const projects: Project[] = [
   {
     name: "Custom CI/CD Pipeline Manager",
     description:
-      "A simple CI/CD pipeline management system with a web dashboard and Python backend, deployable via Docker Compose. Features include real-time pipeline monitoring, background job execution, live log streaming, and an auto-refresh dashboard. Pipelines are defined as JSON with configurable steps, variables, and timeouts. The frontend is built with TypeScript and React, offering a lightweight local alternative to hosted CI/CD tooling.",
+      "A CI/CD pipeline management system re-architected around an AI decision layer: failure classification, log triage, issue routing, and notification filtering are small typed judgments from Laya (an open-weights decision model self-hosted behind a local gateway), composed into ordinary pipeline logic — never generated prose. Go backend and CLI with a JSON-defined pipeline engine (steps, variables, timeouts, retries), a Next.js/TypeScript dashboard with a live decision log and notification feed, Docker Compose deployment, and a deterministic heuristic provider so the system never fails because the AI layer did.",
     link: "https://github.com/jkalend/custom-cicd",
-    tags: ["Python", "TypeScript", "React", "CI/CD", "Docker"],
+    tags: ["Go", "TypeScript", "Next.js", "CI/CD", "AI Decision Layer", "Docker"],
     featured: true,
   },
   {
@@ -83,6 +83,13 @@ export const projects: Project[] = [
       "Test-time RL adaptation using synthetic entity labels from LLMs (Qwen, Llama) with a confidence-based curriculum. Pipeline: generate labels with crash-resilient output, train with curriculum GRPO, evaluate source/target F1. Uses GRPO + Unsloth + QLoRA for memory-efficient training on a single RTX 4090 (24GB). Supports multi-model label generation and resume for interrupted runs. Designed for single-GPU experimentation with stronger adaptation strategies.",
     link: "https://github.com/jkalend/RL_confidence_weighted",
     tags: ["Python", "PyTorch", "RL", "GRPO", "QLoRA"],
+  },
+  {
+    name: "Laya Realms",
+    description:
+      "A tile RPG in heavy development, with terminal and windowed views, where every NPC judgment can be inspected: a Rust simulation owns movement, combat, quests, and consequences, while typed decisions come from Laya (an open-weights decision model, self-hosted behind a local gateway) with a complete deterministic offline fallback. Three cities, seven dungeon floors, boss encounters that judge your record, and ratatui + macroquad renderers sharing one save format.",
+    link: "https://github.com/jkalend/jev-realms",
+    tags: ["Rust", "Game Development", "AI Decision Layer", "ratatui", "Macroquad"],
   },
 ];
 
